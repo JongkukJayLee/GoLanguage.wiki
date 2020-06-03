@@ -32,3 +32,26 @@ func main() {
     fmt.Println("Welcome Gophers")
 }
 ```
+
+__The Go tools__
+
+```
+> go run welcome.go
+Welcome Gophers
+
+> go build welcom.go
+> welcome
+Welcome Gophers
+
+> go help
+
+...
+
+The commands are:
+
+* fmt: gofmt (reformat) package sources
+* get: download and install packages and dependencies
+* test: test packages
+  * a built-in test suite, performance testing
+```
+
