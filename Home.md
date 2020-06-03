@@ -49,9 +49,9 @@ Welcome Gophers
 
 The commands are:
 
-* fmt: gofmt (reformat) package sources
-* get: download and install packages and dependencies
-* test: test packages
-  * a built-in test suite, performance testing
+fmt: gofmt (reformat) package sources
+get: download and install packages and dependencies
+test: test packages
+      a built-in test suite, performance testing
 ```
 
