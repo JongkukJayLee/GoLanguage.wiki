@@ -16,3 +16,15 @@ __Language Characteristics__
 * Concurrent by default: easily use thread
 * Garbage collected: reduce pause system time during garbage collection
 * Simplicity as a core value: simplify our real work in time and effort
+
+![pc1](https://github.com/JongkukJayLee/GoLanguage/blob/master/images/gi4.jpg)
+
+Strong for Web service and Web application due to API's network standard library and build-in concurrent model
+
+ 
+
+
+
+
+
+
