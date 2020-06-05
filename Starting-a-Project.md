@@ -16,6 +16,8 @@ Ctrl + Shift + P: install tools
 
 __Creating Project__
 
+![pc1](https://github.com/JongkukJayLee/GoLanguage/blob/master/images/gi12.jpg)
+
 ![pc1](https://github.com/JongkukJayLee/GoLanguage/blob/master/images/gi10.jpg)
 
 ![pc1](https://github.com/JongkukJayLee/GoLanguage/blob/master/images/gi11.jpg)
